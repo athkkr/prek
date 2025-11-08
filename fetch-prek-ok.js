@@ -124,8 +124,14 @@ function jsonToCsv(data, columns) {
 
         const csvData = jsonToCsv(allEvents, CSV_COLUMNS);
 
-        fs.writeFileSync('output.csv', csvData, 'utf8');
-        console.log('\nAll done! CSV saved to output.csv');
+        // Generate timestamp for filename
+        const now = new Date();
+        const timestamp = now.toISOString().replace(/[:.]/g, '-').slice(0, 19);
+        const outputPath = `data/events-${timestamp}.csv`;
+
+        fs.writeFileSync(outputPath, csvData, 'utf8');
+        console.log(`\nAll done! CSV saved to ${outputPath}`);
+        console.log(`Total events fetched: ${allEvents.length}`);
 
     } catch (err) {
         console.error("Unexpected error in main:", err);

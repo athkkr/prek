@@ -1,0 +1,12 @@
+# Data directory - contains fetched CSV files
+data/*
+!data/.gitkeep
+
+# Node modules (if added in the future)
+node_modules/
+
+# Log files
+*.log
+
+# Environment variables
+.env

@@ -1,0 +1,12 @@
+{
+  "name": "prek",
+  "version": "1.0.0",
+  "description": "Prekindle event data fetcher",
+  "type": "module",
+  "scripts": {
+    "fetch": "node fetch-prek-ok.js"
+  },
+  "keywords": ["prekindle", "events", "csv"],
+  "author": "",
+  "license": "ISC"
+}
